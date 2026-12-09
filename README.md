@@ -1,4 +1,6 @@
-# OpenBat
+<div align="center">
+  <img src=".github/assets/openbat-logo.png" alt="OpenBat" width="600">
+</div>
 
 OpenBat is an open-source project building reliable connectors to monitor and control home batteries across brands.
 
