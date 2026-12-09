@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Local credentials
+.env
+.env.*
+*.env
+!.env.example
+!*.env.example
+.token
+.tokens
+*.token
+*.tokens
+token.json
+tokens.json
+token.txt
+tokens.txt
